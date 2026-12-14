@@ -1,0 +1,16 @@
+﻿@model WeatherApplication.Models.ErrorViewModel
+
+<div class="text-danger">
+    <h1 class="display-4">Error.</h1>
+    <h3>Request ID: @Model.RequestId</h3>
+    <p>
+        @if (Model.ShowRequestId)
+        {
+                <strong>@Model.RequestId</strong>
+        }
+        else
+        {
+                <strong>No request ID available.</strong>
+        }
+    </p>
+</div>
